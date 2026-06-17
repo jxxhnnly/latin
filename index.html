@@ -471,16 +471,19 @@
 <nav>
   <ul>
     <li><a href="#intro">🌍 스페인 기초</a></li>
-    <li><a href="#history">📜 스페인 역사</a></li>
+    <li><a href="#history">📜 역사</a></li>
     <li><a href="#arch">🏛️ 건축</a></li>
     <li><a href="#food">🍷 음식·와인</a></li>
     <li><a href="#festival">🎉 축제</a></li>
     <li><a href="#arts">💃 플라멩코·투우</a></li>
-    <li><a href="#latam">🗺️ 중남미 개관</a></li>
-    <li><a href="#civilizations">🏺 고대 문명</a></li>
+    <li><a href="#latam">🗺️ 중남미</a></li>
+    <li><a href="#civilizations">🏺 고대문명</a></li>
     <li><a href="#mexico">🇲🇽 멕시코</a></li>
     <li><a href="#tango">🎵 탱고</a></li>
-    <li><a href="#quiz">📝 퀴즈</a></li>
+    <li><a href="#map">🗺️ 지도암기</a></li>
+    <li><a href="#countries">🌐 국가정리</a></li>
+    <li><a href="#essay">✍️ 서술형</a></li>
+    <li><a href="#quiz">📝 OX100</a></li>
   </ul>
 </nav>
 
@@ -1664,103 +1667,408 @@
 </div>
 
 <!-- ═══════════════════════════════════════════════
-     CHAPTER 11: 퀴즈
+     CHAPTER 11: 지도 암기
 ═══════════════════════════════════════════════ -->
-<div id="quiz" class="section">
+<div id="map" class="section">
   <div class="section-header" onclick="toggleSection(this)">
-    <span class="section-icon">📝</span>
-    <span class="section-title">Chapter 11 — 실력 확인 퀴즈</span>
+    <span class="section-icon">🗺️</span>
+    <span class="section-title">Chapter 11 — 지도 암기 (시험 직접 출제 파트)</span>
     <span class="section-toggle">▼</span>
   </div>
   <div class="section-body">
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q1. 1492년 스페인 역사에서 일어난 두 가지 사건은?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 스페인 내전 시작 + 프랑코 집권</button></li>
-        <li><button onclick="checkQ(this, true)">B. 이슬람 세력 완전 축출(스페인 통일) + 콜럼버스 아메리카 도착</button></li>
-        <li><button onclick="checkQ(this, false)">C. 레판토 해전 승리 + 무적함대 출항</button></li>
-        <li><button onclick="checkQ(this, false)">D. 카스티야-아라곤 왕국 결혼 동맹 + 종교재판소 설립</button></li>
-      </ul>
-      <div class="quiz-result" id="r1"></div>
+    <div class="callout warning">
+      <div class="callout-title">🚨 주의</div>
+      2024 여름계절 족보에서 <strong>지도 문제 직접 출제</strong>됨. 갈리시아·바스크·카탈루냐·안달루시아·발렌시아 위치, 중남미 국가 위치 암기 필수.
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q2. 탱고의 3가지 요인이 결합되어 탄생한 직접적 전신은?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 살사</button></li>
-        <li><button onclick="checkQ(this, false)">B. 아바네라</button></li>
-        <li><button onclick="checkQ(this, true)">C. 밀롱가</button></li>
-        <li><button onclick="checkQ(this, false)">D. 칸돔베</button></li>
-      </ul>
-      <div class="quiz-result" id="r2"></div>
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">🇪🇸 스페인 자치주 지도 암기 <span>▼</span></div>
+      <div class="sub-body">
+        <!-- SVG 스페인 지도 (번호로 지역 표시) -->
+        <svg viewBox="0 0 520 400" style="width:100%;max-width:560px;display:block;margin:0 auto 16px;" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,sans-serif">
+          <!-- 배경 -->
+          <rect width="520" height="400" fill="#e8f4ff" rx="12"/>
+          <!-- 이베리아 반도 윤곽 (단순화) -->
+          <path d="M80,60 L440,60 L460,120 L470,200 L440,300 L380,360 L200,370 L100,320 L60,220 L60,140 Z" fill="#c8e0f4" stroke="#5b9bd5" stroke-width="2"/>
+          <!-- 피레네 산맥 표시 -->
+          <path d="M300,60 L440,60" stroke="#7fbfdf" stroke-width="4" stroke-dasharray="6,3"/>
+          <text x="370" y="52" font-size="10" fill="#2e6da8" font-weight="600">피레네 산맥</text>
+
+          <!-- 지역 블록들 (근사 위치) -->
+          <!-- ① 갈리시아 (북서) -->
+          <rect x="65" y="65" width="90" height="80" rx="6" fill="#b5d8f0" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="110" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">①</text>
+          <text x="110" y="116" text-anchor="middle" font-size="10" fill="#2e6da8">갈리시아</text>
+
+          <!-- ② 아스투리아스 -->
+          <rect x="158" y="65" width="80" height="50" rx="6" fill="#d0e8f8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="198" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#1a2a3a">②</text>
+          <text x="198" y="103" text-anchor="middle" font-size="9" fill="#2e6da8">아스투리아스</text>
+
+          <!-- ③ 바스크 (북동) -->
+          <rect x="340" y="65" width="90" height="55" rx="6" fill="#a8cef0" stroke="#2e6da8" stroke-width="2"/>
+          <text x="385" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">③</text>
+          <text x="385" y="106" text-anchor="middle" font-size="10" fill="#2e6da8">바스크</text>
+
+          <!-- ④ 카탈루냐 (동북) -->
+          <rect x="390" y="120" width="75" height="80" rx="6" fill="#90c4e8" stroke="#2e6da8" stroke-width="2"/>
+          <text x="428" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">④</text>
+          <text x="428" y="172" text-anchor="middle" font-size="10" fill="#2e6da8">카탈루냐</text>
+
+          <!-- ⑤ 카스티야 이 레온 (북중부) -->
+          <rect x="120" y="120" width="160" height="90" rx="6" fill="#d6eaf8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="200" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">⑤</text>
+          <text x="200" y="177" text-anchor="middle" font-size="9" fill="#2e6da8">카스티야 이 레온</text>
+
+          <!-- ⑥ 마드리드 (중심) -->
+          <circle cx="265" cy="222" r="22" fill="#5b9bd5" stroke="#2e6da8" stroke-width="2"/>
+          <text x="265" y="218" text-anchor="middle" font-size="12" font-weight="700" fill="white">⑥</text>
+          <text x="265" y="232" text-anchor="middle" font-size="9" fill="white">마드리드</text>
+
+          <!-- ⑦ 발렌시아 (동부) -->
+          <rect x="390" y="205" width="70" height="110" rx="6" fill="#b5d8f0" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="425" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">⑦</text>
+          <text x="425" y="270" text-anchor="middle" font-size="10" fill="#2e6da8">발렌시아</text>
+
+          <!-- ⑧ 안달루시아 (남부) -->
+          <rect x="120" y="295" width="250" height="75" rx="6" fill="#fce4ec" stroke="#f48fb1" stroke-width="2"/>
+          <text x="245" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2a3a">⑧</text>
+          <text x="245" y="345" text-anchor="middle" font-size="11" fill="#880e4f">안달루시아</text>
+
+          <!-- ⑨ 엑스트레마두라 -->
+          <rect x="70" y="210" width="110" height="80" rx="6" fill="#d6eaf8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="125" y="247" text-anchor="middle" font-size="11" font-weight="700" fill="#1a2a3a">⑨</text>
+          <text x="125" y="262" text-anchor="middle" font-size="9" fill="#2e6da8">엑스트레마두라</text>
+
+          <!-- 발레아레스 제도 (지중해 섬) -->
+          <ellipse cx="455" cy="325" rx="30" ry="18" fill="#c8e0f4" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="455" y="321" text-anchor="middle" font-size="9" font-weight="700" fill="#1a2a3a">발레아레스</text>
+          <text x="455" y="333" text-anchor="middle" font-size="8" fill="#2e6da8">제도</text>
+
+          <!-- 카나리아 제도 (좌하단) -->
+          <ellipse cx="95" cy="355" rx="35" ry="18" fill="#c8e0f4" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="95" y="351" text-anchor="middle" font-size="9" font-weight="700" fill="#1a2a3a">카나리아</text>
+          <text x="95" y="363" text-anchor="middle" font-size="8" fill="#2e6da8">제도(서아프리카)</text>
+
+          <!-- 범례 -->
+          <text x="10" y="392" font-size="9" fill="#5a7a9a">* 실제 지형과 다소 다를 수 있음 (위치 상대적 암기용)</text>
+        </svg>
+
+        <div class="table-wrap">
+          <table>
+            <tr><th>번호</th><th>지역</th><th>주도</th><th>핵심 키워드</th></tr>
+            <tr><td>①</td><td><strong>갈리시아</strong></td><td>산티아고</td><td>산티아고 순례길 / 대서양 해산물 / 갈리시아어</td></tr>
+            <tr><td>②</td><td>아스투리아스</td><td>오비에도</td><td>낙농업 / 단 한 번도 외세 지배 안 받은 청정지역</td></tr>
+            <tr><td>③</td><td><strong>바스크</strong></td><td>빌바오</td><td>구겐하임 미술관 / ETA 독립운동 / 바스크어(완전히 다름)</td></tr>
+            <tr><td>④</td><td><strong>카탈루냐</strong></td><td>바르셀로나</td><td>GDP 20% / 독립운동 / 가우디 / FC바르셀로나</td></tr>
+            <tr><td>⑤</td><td>카스티야 이 레온</td><td>—</td><td>과거 스페인 중심지 / 살라망카 대학 / 레꽁키스타 주역</td></tr>
+            <tr><td>⑥</td><td><strong>마드리드</strong></td><td>마드리드 시</td><td>수도 / 이베리아반도 정중앙 / 레알 마드리드</td></tr>
+            <tr><td>⑦</td><td><strong>발렌시아</strong></td><td>발렌시아 시</td><td>오렌지·쌀·빠에야 / 파야스 축제 / "신의 선물"</td></tr>
+            <tr><td>⑧</td><td><strong>안달루시아</strong></td><td>세비야</td><td>플라멩코·투우 고향 / 알함브라 / 아프리카 인접 / GDP 꼴찌</td></tr>
+            <tr><td>⑨</td><td>엑스트레마두라</td><td>—</td><td>포르투갈 접경</td></tr>
+          </table>
+        </div>
+
+        <div class="callout exam">
+          <div class="callout-title">⭐ 지도 빈출 OX</div>
+          <ul>
+            <li>바르셀로나는 <strong>카탈루냐</strong> 자치주의 주도다 → ✅</li>
+            <li>플라멩코의 고향은 <strong>안달루시아</strong>다 → ✅</li>
+            <li>구겐하임 미술관은 <strong>바스크</strong> 주 빌바오에 있다 → ✅</li>
+            <li>발렌시아는 스페인에서 올리브유 생산량 1위 지역이다 → ❌ (올리브는 전국, 발렌시아는 쌀·오렌지)</li>
+            <li>카나리아 제도는 지중해 섬이다 → ❌ (서아프리카 앞 대서양)</li>
+            <li>산티아고 데 콤포스텔라는 <strong>갈리시아</strong>에 있다 → ✅</li>
+          </ul>
+        </div>
+      </div>
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q3. 스페인에만 있는 독자적 건축 양식 2가지는?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 로마네스크 + 고딕</button></li>
-        <li><button onclick="checkQ(this, false)">B. 바로크 + 모더니즘</button></li>
-        <li><button onclick="checkQ(this, true)">C. 무데하르 + 플라테레스크</button></li>
-        <li><button onclick="checkQ(this, false)">D. 르네상스 + 해체주의</button></li>
-      </ul>
-      <div class="quiz-result" id="r3"></div>
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">🌎 중남미 지도 암기 <span>▼</span></div>
+      <div class="sub-body">
+        <svg viewBox="0 0 420 560" style="width:100%;max-width:480px;display:block;margin:0 auto 16px;" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,sans-serif">
+          <rect width="420" height="560" fill="#e8f4ff" rx="12"/>
+          <!-- 멕시코 -->
+          <path d="M30,30 L180,30 L200,80 L160,120 L80,130 L30,90Z" fill="#90c4e8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="110" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#1a2a3a">①멕시코</text>
+          <!-- 중미 (묶어서) -->
+          <path d="M160,120 L200,80 L230,100 L210,160 L170,165Z" fill="#b5d8f0" stroke="#5b9bd5" stroke-width="1"/>
+          <text x="195" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#1a2a3a">②중미</text>
+          <!-- 쿠바 -->
+          <ellipse cx="195" cy="75" rx="38" ry="14" fill="#fce4ec" stroke="#f48fb1" stroke-width="1.5"/>
+          <text x="195" y="79" text-anchor="middle" font-size="10" font-weight="700" fill="#880e4f">③쿠바</text>
+          <!-- 콜롬비아 -->
+          <path d="M170,165 L230,160 L250,210 L200,230 L160,210Z" fill="#d6eaf8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="205" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#1a2a3a">④콜롬비아</text>
+          <!-- 베네수엘라 -->
+          <path d="M230,160 L310,155 L320,200 L260,215 L250,210Z" fill="#fff8e1" stroke="#f0d080" stroke-width="1.5"/>
+          <text x="275" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#5a4000">⑤베네수엘라</text>
+          <!-- 에콰도르 -->
+          <path d="M160,210 L200,230 L195,275 L155,270Z" fill="#e8f5e9" stroke="#81c784" stroke-width="1.5"/>
+          <text x="178" y="250" text-anchor="middle" font-size="10" font-weight="700" fill="#1b5e20">⑥에콰도르</text>
+          <!-- 페루 -->
+          <path d="M155,270 L200,270 L215,350 L155,360 L130,320Z" fill="#b5d8f0" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="173" y="315" text-anchor="middle" font-size="11" font-weight="700" fill="#1a2a3a">⑦페루</text>
+          <!-- 브라질 (크게) -->
+          <path d="M215,190 L340,175 L380,250 L370,390 L280,420 L215,380 L215,350 L215,270Z" fill="#fce4ec" stroke="#f48fb1" stroke-width="2"/>
+          <text x="295" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#880e4f">⑧브라질</text>
+          <!-- 볼리비아 -->
+          <path d="M200,350 L215,350 L215,380 L270,390 L260,430 L195,430 L185,390Z" fill="#d6eaf8" stroke="#5b9bd5" stroke-width="1.5"/>
+          <text x="228" y="395" text-anchor="middle" font-size="10" font-weight="700" fill="#1a2a3a">⑨볼리비아</text>
+          <!-- 칠레 (가늘고 길게) -->
+          <path d="M130,360 L155,360 L185,430 L185,530 L155,535 L125,480 L115,400Z" fill="#a8cef0" stroke="#2e6da8" stroke-width="1.5"/>
+          <text x="148" y="455" text-anchor="middle" font-size="11" font-weight="700" fill="#2e6da8">⑩칠레</text>
+          <!-- 아르헨티나 -->
+          <path d="M185,430 L260,430 L275,490 L240,540 L195,535 L185,530Z" fill="#f3e5f5" stroke="#ce93d8" stroke-width="1.5"/>
+          <text x="228" y="482" text-anchor="middle" font-size="11" font-weight="700" fill="#6a1b9a">⑪아르헨티나</text>
+          <!-- 우루과이 -->
+          <path d="M270,430 L310,435 L305,465 L275,465 L260,450Z" fill="#e8f5e9" stroke="#81c784" stroke-width="1.5"/>
+          <text x="287" y="450" text-anchor="middle" font-size="9" font-weight="700" fill="#1b5e20">⑫우루과이</text>
+          <!-- 파라과이 -->
+          <path d="M260,390 L305,390 L310,435 L270,430 L260,430Z" fill="#fff8e1" stroke="#f0d080" stroke-width="1.5"/>
+          <text x="285" y="415" text-anchor="middle" font-size="9" font-weight="700" fill="#5a4000">⑬파라과이</text>
+
+          <text x="10" y="552" font-size="9" fill="#5a7a9a">* 크기·형태 단순화 — 위치 상대적 암기용</text>
+        </svg>
+
+        <div class="table-wrap">
+          <table>
+            <tr><th>번호</th><th>국가</th><th>핵심 암기 포인트</th></tr>
+            <tr><td>①</td><td><strong>멕시코</strong></td><td>아즈텍 후예 / 인구 1.3억 / 메스티소 60% / 마약·NAFTA</td></tr>
+            <tr><td>②</td><td>중미 (과테말라~파나마)</td><td>파나마 운하(1914 미국 완성) / 코스타리카 안정적</td></tr>
+            <tr><td>③</td><td><strong>쿠바</strong></td><td>중남미 유일 독재공산국 / 카스트로+체 게바라 / 살사·차차차 본고장</td></tr>
+            <tr><td>④</td><td>콜롬비아</td><td>6.25 한국전쟁 참전 지원 / 세계 최대 코카인 생산국</td></tr>
+            <tr><td>⑤</td><td><strong>베네수엘라</strong></td><td>남미 최대 산유국인데 1인당 GDP 최하위 / 차베스 포퓰리즘 / 지구상 최악 국가</td></tr>
+            <tr><td>⑥</td><td>에콰도르</td><td>자국 화폐 폐지 → 미국 달러 공식 통화</td></tr>
+            <tr><td>⑦</td><td><strong>페루</strong></td><td>잉카 제국 후손 / 마추픽추 / 중남미 중 가장 친한국적 / 후지모리 정권</td></tr>
+            <tr><td>⑧</td><td><strong>브라질</strong></td><td>포르투갈어 / 세계 5위 면적·인구 / GDP 세계 8위 / 삼바·카니발</td></tr>
+            <tr><td>⑨</td><td>볼리비아</td><td>내륙국인데 해군 있음 / 칠레에 바다 뺏김 / 원주민 비율 높음 / 남미 최고 빈국</td></tr>
+            <tr><td>⑩</td><td><strong>칠레</strong></td><td>백인 95% / 남미 최고 경제 / 한국과 최초 FTA / 피노체트 독재 후 급성장 / 길쭉한 모양</td></tr>
+            <tr><td>⑪</td><td><strong>아르헨티나</strong></td><td>백인 97% / 탱고 / 20C 초 세계 5대 경제대국 → 포퓰리즘으로 몰락 / 포클랜드(말비나스) 전쟁</td></tr>
+            <tr><td>⑫</td><td>우루과이</td><td>남미에서 가장 자유롭고 안정된 정치·사회 / 1인당 GDP 높음</td></tr>
+            <tr><td>⑬</td><td>파라과이</td><td>메스티소 95% / 공항도 없음 / 경제력 낮음</td></tr>
+          </table>
+        </div>
+      </div>
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q4. "빌바오 효과"의 두 가지 의미를 가장 잘 설명한 것은?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 유명 건축가를 유치하면 노벨상을 받을 수 있다</button></li>
-        <li><button onclick="checkQ(this, false)">B. 스페인 바스크 지역의 경제적 자립을 의미한다</button></li>
-        <li><button onclick="checkQ(this, true)">C. 문화시설로 도시를 부활시키는 것 + 문화가 소비가 아닌 생산의 수단이 될 수 있음</button></li>
-        <li><button onclick="checkQ(this, false)">D. 가우디 건축물이 관광 수입 1위라는 것</button></li>
-      </ul>
-      <div class="quiz-result" id="r4"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CHAPTER 12: 국가별 세부 정리
+═══════════════════════════════════════════════ -->
+<div id="countries" class="section">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">🌐</span>
+    <span class="section-title">Chapter 12 — 중남미 국가별 세부 정리 (시험 지뢰 모음)</span>
+    <span class="section-toggle">▼</span>
+  </div>
+  <div class="section-body">
+
+    <div class="callout important">
+      <div class="callout-title">📌 인종·언어 분류 암기</div>
+      <div class="table-wrap"><table>
+        <tr><th>혼혈 구분</th><th>조합</th><th>예시 국가</th></tr>
+        <tr><td><strong>메스티소</strong></td><td>백인 + 원주민</td><td>멕시코(60%), 콜롬비아(58%)</td></tr>
+        <tr><td><strong>물라토</strong></td><td>백인 + 흑인</td><td>쿠바(51%), 콜롬비아(14%)</td></tr>
+        <tr><td><strong>삼보</strong></td><td>원주민 + 흑인</td><td>카리브해 연안</td></tr>
+      </table></div>
+      <p style="margin-top:8px;">중남미 언어 다양성: <span class="kw">스페인어</span> · <span class="kw">포르투갈어(브라질)</span> · 영어 · 불어 · 네덜란드어 · 원주민어</p>
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q5. 플라멩코에서 "청중·연주가·무희가 서로 흥을 돋구는 것"을 뭐라 하나?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 두엔데</button></li>
-        <li><button onclick="checkQ(this, false)">B. 칸떼 혼도</button></li>
-        <li><button onclick="checkQ(this, false)">C. 시기리야</button></li>
-        <li><button onclick="checkQ(this, true)">D. 할레오</button></li>
-      </ul>
-      <div class="quiz-result" id="r5"></div>
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">🌎 중미 국가 정리 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="table-wrap"><table>
+          <tr><th>국가</th><th>인종 특징</th><th>핵심 이슈</th><th>기억 포인트</th></tr>
+          <tr><td><strong>멕시코</strong></td><td>메스티소 60% / 인디언 30% / 백인 9%</td><td>마약·인종차별·NAFTA</td><td>백인 9%가 헤게모니 장악 / 제도혁명당 80년 집권</td></tr>
+          <tr><td>과테말라</td><td>메스티소 56% / 원주민 44% / 백인 1%</td><td>문맹률 45%</td><td>한국 봉제기업 다수 진출 / 경제력 낮음</td></tr>
+          <tr><td>온두라스</td><td>메스티소 90%</td><td>폐쇄적 정치</td><td>관광 금지 / 경제력 최하</td></tr>
+          <tr><td>니카라과</td><td>메스티소 69% / 백인 17%</td><td>산디니스타 운동</td><td>80년대 마르크스주의 → 우파 → 현 좌파 / 중국의 운하건설권 요구</td></tr>
+          <tr><td><strong>코스타리카</strong></td><td>백인+메스티소 94%</td><td>—</td><td>미국 은퇴이민자 多 / 파나마와 함께 <strong>중남미에서 가장 안정적</strong></td></tr>
+          <tr><td><strong>파나마</strong></td><td>메스티소 70%</td><td>파나마 운하</td><td>운하 1914 미국 완성 → 1999 파나마 양도 → 기술력 부족으로 현재도 미국 운영</td></tr>
+          <tr><td><strong>쿠바</strong></td><td>물라토 51% / 백인 37% / 흑인 11%</td><td>독재공산</td><td>살사·차차차 본고장 / 설탕·담배·관광 / 피델 카스트로+체 게바라</td></tr>
+        </table></div>
+      </div>
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q6. 마야 문명이 스페인에 의해 소멸하기 전에 이미 쇠퇴한 주된 이유는?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 화산 폭발로 인한 자연재해</button></li>
-        <li><button onclick="checkQ(this, true)">B. 부족들 간의 끊임없는 전쟁으로 자체 붕괴</button></li>
-        <li><button onclick="checkQ(this, false)">C. 유럽에서 전염된 천연두</button></li>
-        <li><button onclick="checkQ(this, false)">D. 아즈텍 제국의 침략</button></li>
-      </ul>
-      <div class="quiz-result" id="r6"></div>
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">🌍 남미 국가 정리 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="table-wrap"><table>
+          <tr><th>국가</th><th>인종</th><th>1인당 GDP</th><th>핵심 이슈·특징</th></tr>
+          <tr><td><strong>콜롬비아</strong></td><td>메스티소 58% / 백인 20%</td><td>7,000$</td><td>6.25 한국전 지원 / 한때 세계 최대 코카인 생산국 (마약 풍선효과 → 현재는 멕시코)</td></tr>
+          <tr><td>에콰도르</td><td>메스티소 65% / 원주민 25%</td><td>6,000$</td><td>극심한 인플레이션 → <strong>자국 화폐 폐지, 미국 달러 사용</strong></td></tr>
+          <tr><td><strong>베네수엘라</strong></td><td>백인 우세 (스페인계 등)</td><td>~2,000$</td><td>남미 최대 산유국인데 GDP 최하 / 차베스 포퓰리즘(기본소득 → 실패) / 인플레이션 10만% / 아이들 예방접종 못 받는 나라</td></tr>
+          <tr><td><strong>페루</strong></td><td>원주민 45% / 메스티소 37%</td><td>8,000$</td><td>잉카 후손 / <strong>중남미 중 가장 친한국적</strong> / 후지모리(일본계) 정권 경제성장</td></tr>
+          <tr><td>볼리비아</td><td>께추아 30% / 아이마라 25% / 메스티소 30%</td><td>4,000$</td><td>내륙국인데 해군 있음(칠레에 바다 빼앗겨) / 남미 최고 빈국 / 정치 불안정</td></tr>
+          <tr><td><strong>칠레</strong></td><td>백인 95%</td><td>17,000$</td><td>지중해성 기후 / 한국과 <strong>최초 FTA</strong> / 피노체트 독재(1973-90) 후 급성장 / 와인 산업</td></tr>
+          <tr><td><strong>브라질</strong></td><td>백인 55% / 흑백혼혈 38%</td><td>9,000$</td><td>포르투갈어 / 세계 5위 면적·인구 / GDP 세계 8위 / 룰라 대통령</td></tr>
+          <tr><td><strong>우루과이</strong></td><td>백인 88%</td><td>18,000$</td><td><strong>남미에서 가장 자유롭고 안정된 정치·사회</strong> / 소탈한 대통령(무히카) / 비옥한 땅</td></tr>
+          <tr><td>파라과이</td><td>메스티소 95%</td><td>6,000$</td><td>공항도 없음 / 봉제산업 / 아르헨티나·브라질에 치임 / 경제력 낮음</td></tr>
+          <tr><td><strong>아르헨티나</strong></td><td>백인 97%</td><td>9,000$</td><td>남미 백인 비율 1위 / 탱고 / 20C 초 세계 5대 경제대국 → <strong>포퓰리즘으로 몰락</strong> / 포클랜드(말비나스) 영국과 분쟁</td></tr>
+        </table></div>
+        <div class="callout tip">
+          <div class="callout-title">💡 쿠바 흑인 비율이 높은 이유</div>
+          사탕수수 농사(노동집약) → 아프리카 흑인 노예 대거 유입. 스페인의 노예 무역 방식 = 한 묶음 단위로 거래 → 고향 문화 유지 가능 → 아프리카 음악+유럽 = <strong>살사·차차차·룸바</strong> 탄생.
+        </div>
+      </div>
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q7. 스페인 내전이 "2차 세계대전의 전주곡"으로 불리는 이유는?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 내전 기간과 2차 대전 기간이 겹쳤기 때문</button></li>
-        <li><button onclick="checkQ(this, false)">B. 미국이 스페인 내전 결과로 참전을 결정했기 때문</button></li>
-        <li><button onclick="checkQ(this, true)">C. 독일-이탈리아가 내전을 계기로 추축국 동맹을 맺었고, 히틀러가 게르니카에서 신무기를 테스트했기 때문</button></li>
-        <li><button onclick="checkQ(this, false)">D. 스페인에서 파시즘이 처음 탄생했기 때문</button></li>
-      </ul>
-      <div class="quiz-result" id="r7"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CHAPTER 13: 서술형 답안 템플릿
+═══════════════════════════════════════════════ -->
+<div id="essay" class="section">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">✍️</span>
+    <span class="section-title">Chapter 13 — 서술형 답안 템플릿 (그대로 외워 쓰는 문장)</span>
+    <span class="section-toggle">▼</span>
+  </div>
+  <div class="section-body">
+
+    <div class="callout warning">
+      <div class="callout-title">🚨 사용법</div>
+      각 템플릿의 <strong>"그대로 외울 답안"</strong>을 통째로 외워. 시험장에서 키워드 순서대로 풀어쓰면 고득점.
     </div>
 
-    <div class="quiz-box">
-      <div class="quiz-q">Q8. 중남미 독립운동의 한계로 가장 옳은 것은?</div>
-      <ul class="quiz-options">
-        <li><button onclick="checkQ(this, false)">A. 원주민들이 독립 후 권력을 잡지 못했기 때문에 한계가 있다</button></li>
-        <li><button onclick="checkQ(this, true)">B. 끄리오요(중남미 태생 스페인계 백인) 주도의 독립으로, 스페인 본토인에서 끄리오요로의 엘리트간 권력 이동에 불과했다</button></li>
-        <li><button onclick="checkQ(this, false)">C. 독립 후 모든 나라가 하나의 연합국으로 통일되지 못했다</button></li>
-        <li><button onclick="checkQ(this, false)">D. 미국의 지원이 없어서 완전한 독립을 이루지 못했다</button></li>
-      </ul>
-      <div class="quiz-result" id="r8"></div>
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">① 1492년의 역사적 의미 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>스페인 통일 / 콜럼버스 / 최초의 근대적 중앙집권 제국 / 세계가 하나의 체제로 / 제국주의 단초</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        1492년은 스페인 역사상 가장 중요한 해이다. 같은 해 1월, 카톨릭 양왕(페르난도 국왕과 이사벨 여왕)이 800년간의 레꽁키스타를 완수하고 이슬람 세력을 완전히 축출하여 스페인을 통일하였다. 같은 해 10월에는 이사벨 여왕의 지원을 받은 콜럼버스가 아메리카 대륙에 도달하여 신대륙 식민화가 시작되었다. 이를 통해 세계 최초의 근대적 중앙집권 제국이 탄생하였고, 고립되어 발전하던 세계가 하나의 체제로 편입되어 진정한 세계사가 시작되었다. 또한 19세기에 절정에 이르는 제국주의의 단초를 제공한 해로 평가된다.
+        </div>
+        <div class="callout warning"><div class="callout-title">감점 포인트</div>
+        "콜럼버스가 신대륙을 발견했다"는 표현 주의 — 원주민 입장에선 이미 있던 땅. 교안 표현대로 "아메리카 대륙에 도달했다"고 쓸 것.
+        </div>
+      </div>
     </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">② 레판토 해전의 역사적 의의 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>이슬람 서진 저지 / 지중해 패권 / 스페인 세계 최강국 도약 / 근대 무기 vs 중세 무기</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        1571년 레판토 해전은 세 가지 역사적 의의를 갖는다. 첫째, 유럽적 시각에서 이슬람 세력의 서진에 맞서 카톨릭 국가들이 연합하여 지중해의 주도권을 지킨 세계사적 사건이다. 둘째, 카톨릭 국가들이 지중해 교역의 헤게모니를 장악하는 계기가 되었다. 셋째, 스페인이 세계 최강국으로 도약하는 계기를 제공하였다. 또한 화승총(근대적 무기)을 앞세운 스페인이 활(중세적 무기)로 무장한 오스만 투르크를 격파함으로써 전쟁의 형태를 근대적으로 전환시킨 전투이기도 하다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">③ 하몽·와인이 스페인인에게 갖는 의미 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>800년 이슬람 지배 / 돼지고기·와인 금지 / 카톨릭 정체성 증명</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        스페인은 711년부터 1492년까지 약 800년간 이슬람의 지배를 받았다. 이슬람은 종교적 이유로 돼지고기와 음주를 금지하였다. 이에 스페인인들은 하몽(돼지 뒷다리 염장·숙성 식품)과 와인을 먹는 행위를 통해 "나는 카톨릭 신자"임을 증명하는 일종의 문화적 정체성 표현으로 삼았다. 따라서 하몽과 와인은 단순한 식품이 아니라, 오랜 이슬람 지배 속에서도 카톨릭 정체성을 지켜온 스페인의 역사적·문화적 상징물이다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">④ 펠리페 2세의 역사적 평가 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>최초의 근대적 행정군주 / 상황실 통치 / 전성기 / 무적함대 패배로 쇠퇴</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        펠리페 2세는 스페인 제국 최전성기를 이끈 군주로, 전쟁터에서 직접 지휘한 아버지 카를로스 1세(마지막 중세적 군주)와 달리 상황실에서 보고서와 서명을 통해 통치하였다. 이로써 그는 역사상 최초의 근대적 행정군주라는 평가를 받는다. 레판토 해전 승리를 통해 스페인 제국의 위상을 최고로 끌어올렸으나, 1588년 무적함대가 영국에 패배하면서 스페인 제국의 쇠퇴가 시작되었다. 즉 그의 치세는 스페인 제국의 정점인 동시에 전환점이었다.
+        </div>
+        <div class="callout warning"><div class="callout-title">감점 포인트 — 자주 틀리는 것</div>
+        카를로스 1세 = 영토 최대 확장 / 펠리페 2세 = 최전성기(전성기와 영토 최대는 다름!). 혼동 주의.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑤ 중남미 혼종성의 장단점 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>Hybridity / 새로운 문화 탄생 / 정체성 부재</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        중남미의 가장 큰 문화적 특징은 혼종성(Hybridity)이다. 이는 유럽(스페인), 원주민, 아프리카 흑인 문화가 뒤섞인 결과이다. 장점으로는 새로운 혼합 문화가 탄생한다는 점이다. 탱고, 살사, 룸바, 차차차 같은 세계적인 음악과 춤이 대표적 사례이다. 단점으로는 정체성 부재를 들 수 있다. 어느 특정 문화에도 완전히 속하지 못하는 모래알 같은 분열이 발생하며, 이는 중남미 독립운동이 강력한 민족적 결속력 없이 끄리오요 엘리트 주도로 끝난 이유 중 하나이기도 하다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑥ 플라멩코의 문화적 의의 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>집시 / 3문화 결합 / 한(恨) / 억압과 천대 / 유네스코 무형유산</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        플라멩코는 15세기 스페인 남부 안달루시아로 건너온 집시들의 전통음악에서 비롯된 예술 형식으로, 인도 음악, 이슬람 음악, 카톨릭 문화가 결합된 3문화 혼합물이다. 오랜 박해와 천대를 받아온 집시들의 한(恨)의 정서를 바탕으로 하며, 죽음·번뇌·절망이 정서적 근원이다. 단순한 집시 음악을 넘어 오늘날 스페인을 대표하는 문화로 발전하였고, 유네스코 인류무형문화유산으로 등록되었다. 억압과 천대의 역사 속에서 꽃피운 문화가 국가를 대표하게 되었다는 점에서 문화의 보편성과 생명력을 보여주는 사례이다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑦ 빌바오 효과 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>쇠락 도시 부활 / 브랜드 가치 / 소비→생산 수단</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        빌바오 효과는 두 가지 의미를 갖는다. 첫째, 상징적인 문화시설 건립을 통해 쇠락한 도시를 부활시키고 도시의 브랜드 가치를 높이는 효과이다. 스페인 바스크 주 빌바오는 포항제철로 인해 철강 산업이 몰락하고 실업과 환경오염에 시달리던 도시였으나, 구겐하임 미술관 건립 이후 연간 백만 명의 관광객이 몰리며 친환경 도시로 재탄생하였다. 둘째, 문화가 단순히 소비의 대상이 아니라 생산의 수단이 될 수 있음을 입증한 세계적인 도시재생 모델이다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑧ 중남미 독립운동의 한계 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>끄리오요 / 엘리트 권력 이동 / 민중 배제</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        중남미 독립운동은 원주민, 메스티소 등 절대 다수 민중이 아닌, 중남미 태생 스페인계 백인인 끄리오요(Criollo)들에 의해 주도되었다. 본국에서 파견된 스페인인들의 식민 통치에 반감을 품은 끄리오요들이 독립을 이끌었지만, 오랜 권위주의와 특권의식 아래 민중 세력은 성장할 기회가 없었다. 따라서 중남미 독립은 스페인 본토인에서 끄리오요들로의 백인 엘리트 간 권력 이동에 불과하였으며, 독립 이후에도 끄리오요들이 오히려 더 악랄하게 민중을 착취하는 구조가 지속되었다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑨ 스페인 내전이 현대사에 끼친 영향 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>20C 최초 이데올로기 전쟁 / 2차 대전 전주곡 / 추축국 동맹 / 게르니카</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        스페인 내전(1936-1939)은 베트남전, 한국전과 더불어 20세기 3대 이데올로기 전쟁 중 하나로, 이념 대립으로 인해 발생한 첫 번째 전쟁이다. 스페인에 파시즘 정부가 들어선 지 5개월 후 2차 세계대전이 발발하였으며, 내전을 계기로 독일과 이탈리아가 추축국 동맹을 맺어 2차 대전 발발에 간접적인 영향을 끼쳤다. 또한 히틀러가 게르니카 폭격을 통해 신무기를 시험함으로써 스페인 내전은 2차 대전의 전주곡으로 평가된다. 예술적으로는 피카소의 「게르니카」, 헤밍웨이의 「누구를 위하여 종은 울리나」 등 내전을 주제로 한 걸작들이 탄생하였다.
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-header" onclick="toggleSub(this)">⑩ 멕시코 벽화 운동의 의의 <span>▼</span></div>
+      <div class="sub-body">
+        <div class="callout tip"><div class="callout-title">핵심 키워드</div>문맹 교육 / 사회참여적 민중지향적 / 국가 정체성 탐구 / 리베라·시케이로스·오로스코</div>
+        <div class="callout important"><div class="callout-title">그대로 외울 답안</div>
+        멕시코 벽화 운동은 1921년 오브레곤 정권에서 교육부장관 바스콘셀로스의 제안으로 시작된 멕시코 특유의 미술 운동이다. 당시 높은 문맹률로 문자 교육이 어려운 상황에서 동네마다 있는 벽에 역사와 혁명을 주제로 그림을 그려 민중을 교육하자는 취지였다. 사회참여적이고 민중지향적이며 집단 창작에 근간을 두었다는 점이 특징이며, 기존 유럽 미술과 구별되는 독자적 문화유산으로 평가된다. 디에고 리베라, 다비드 알파로 시케이로스, 호세 클레멘테 오로스코를 3대 거장으로 꼽으며, 이들은 멕시코의 국가적·문화적 정체성 탐구를 예술로 표현하였다.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CHAPTER 14: 퀴즈
+═══════════════════════════════════════════════ -->
+<div id="quiz" class="section">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-icon">📝</span>
+    <span class="section-title">Chapter 14 — OX 족보형 퀴즈 100개</span>
+    <span class="section-toggle">▼</span>
+  </div>
+  <div class="section-body">
+
+    <div class="callout important">
+      <div class="callout-title">📌 사용법</div>
+      각 문제 클릭 → 정답 확인. 틀린 것만 따로 외우는 방식으로 반복해. 족보에서 선택지 지뢰로 자주 나오는 유형 위주로 구성했어.
+    </div>
+
+    <!-- 점수 표시 -->
+    <div style="background:var(--surface2);border:1.5px solid var(--border);border-radius:10px;padding:14px 18px;margin-bottom:18px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
+      <span style="font-weight:700;color:var(--blue-dark);">내 점수:</span>
+      <span id="score-display" style="font-size:1.3rem;font-weight:700;color:var(--blue-dark);">0 / 0</span>
+      <button onclick="resetAll()" style="margin-left:auto;background:var(--blue-main);color:white;border:none;border-radius:6px;padding:6px 16px;cursor:pointer;font-size:0.85rem;font-family:-apple-system,BlinkMacSystemFont,sans-serif;">초기화</button>
+    </div>
+
+    <div id="ox-container"></div>
 
   </div>
 </div>
@@ -1798,7 +2106,6 @@ function toggleSection(header) {
   body.classList.toggle('open', !isOpen);
   icon.classList.toggle('open', !isOpen);
 }
-
 function toggleSub(header) {
   const body = header.nextElementSibling;
   body.classList.toggle('open');
@@ -1806,35 +2113,216 @@ function toggleSub(header) {
   arrow.textContent = body.classList.contains('open') ? '▲' : '▼';
 }
 
-function checkQ(btn, isCorrect) {
-  const li = btn.parentElement;
-  const ul = li.parentElement;
-  const allBtns = ul.querySelectorAll('button');
-  allBtns.forEach(b => b.disabled = true);
-  btn.classList.add(isCorrect ? 'correct' : 'wrong');
-  if (!isCorrect) {
-    allBtns.forEach(b => {
-      const parentLi = b.parentElement;
-      if (b.dataset.isAnswer) b.classList.add('correct');
+// ── OX 100 퀴즈 데이터 ──
+const oxData = [
+  // 스페인 기초
+  {cat:"스페인 기초", q:"스페인은 로마 카톨릭을 국교로 규정하고 있다.", ans:false, ex:"카톨릭 비율이 94%지만 국교는 없다. 헌법상 무종교 국가."},
+  {cat:"스페인 기초", q:"스페인의 행정단위는 17개 자치주로, 각 주가 거의 독립국 수준의 권한을 갖는다.", ans:true, ex:"서유럽에서 가장 늦게 민주화됐지만 지방자치는 가장 잘 되는 나라."},
+  {cat:"스페인 기초", q:"스페인 수도 마드리드는 지중해 연안에 위치해 있어 수자원이 풍부하다.", ans:false, ex:"마드리드는 이베리아반도 내륙 평원 정중앙. 강이 없어 물 부족, 수도로 부적합한 지형이지만 정중앙이라 선택됨."},
+  {cat:"스페인 기초", q:"스페인 공식 언어는 카스티야어(스페인어), 카탈루냐어, 갈리시아어, 바스크어 4가지이다.", ans:true, ex:"1978년 민주화 헌법으로 다언어 보호. 프랑코 독재 때는 지방어 전면 금지됐었음."},
+  {cat:"스페인 기초", q:"바스크어는 카스티야어와 같은 라틴어 계열 언어이다.", ans:false, ex:"바스크어는 기원이 불명확한 완전히 다른 언어. 다른 공식 언어들과 달리 스페인어와 유사성이 거의 없음."},
+  {cat:"스페인 기초", q:"카탈루냐 독립운동의 주요 이유 중 하나는 스페인 전체 GDP의 20%를 담당함에도 세금 재분배가 불공평하다는 것이다.", ans:true, ex:"카탈루냐는 스페인에서 가장 부유한 주 중 하나."},
+  {cat:"스페인 기초", q:"ETA는 카탈루냐 독립을 위한 무장 조직이다.", ans:false, ex:"ETA는 바스크 조국과 자유의 약자로 바스크 독립을 위한 조직. 2011년 영구 휴전 선언."},
+  {cat:"스페인 기초", q:"스페인의 관광 수입은 관광객 수 기준으로 세계 1위이다.", ans:false, ex:"관광객 수는 미국·프랑스에 밀리지만, 관광 '수입' 기준으로는 1위."},
+  {cat:"스페인 기초", q:"카나리아 제도는 지중해에 위치한 스페인 영토이다.", ans:false, ex:"카나리아 제도는 아프리카 서해안 앞 대서양에 위치. 지중해 섬은 발레아레스 제도."},
+  {cat:"스페인 기초", q:"스페인은 유럽에서 장수 국가 1위이며 그 이유 중 하나로 낙천적 사고방식과 지중해식 식단이 꼽힌다.", ans:true, ex:"평균 수명 83세. 올리브·생선·야채 중심의 지중해 식단."},
+
+  // 스페인 역사
+  {cat:"스페인 역사", q:"레꽁키스타는 스페인이 이슬람 세력을 재정복하는 데 걸린 약 700년간의 전쟁을 말한다.", ans:true, ex:"711년 이슬람 침입 → 1492년 완전 축출까지 약 781년."},
+  {cat:"스페인 역사", q:"카를로스 1세는 역사상 최초의 근대적 행정군주라는 평가를 받는다.", ans:false, ex:"카를로스 1세는 마지막 중세적 군주(전장 직접 지휘). 최초의 근대적 행정군주는 펠리페 2세."},
+  {cat:"스페인 역사", q:"펠리페 2세 치세에 스페인 제국의 영토가 역사상 최대로 확장되었다.", ans:false, ex:"영토 최대 확장은 카를로스 1세 때. 펠리페 2세 때는 최전성기(국력·문화)가 절정."},
+  {cat:"스페인 역사", q:"레판토 해전(1571)에서 스페인은 영국 연합군과 함께 오스만 투르크를 물리쳤다.", ans:false, ex:"카톨릭 연합(스페인+베네치아)이 오스만 투르크를 물리침. 영국은 참전 안 함."},
+  {cat:"스페인 역사", q:"무적함대는 1588년 영국에 패배하면서 스페인 제국 쇠퇴의 시작이 되었다.", ans:true, ex:"바람(프로테스탄트 신풍)과 히트앤런 게릴라 전술에 밀려 패배. 함대 절반, 병사 1/4만 귀환."},
+  {cat:"스페인 역사", q:"스페인 내전(1936-39)은 20세기에 이념 대립으로 발생한 첫 번째 전쟁이다.", ans:true, ex:"베트남전, 한국전과 함께 20C 3대 이데올로기 전쟁."},
+  {cat:"스페인 역사", q:"스페인 내전에서 소련은 프랑코 반란군을 지원하였다.", ans:false, ex:"소련+코민테른은 공화파(인민전선) 정부군 지원. 독일·이탈리아가 프랑코 반란군 지원."},
+  {cat:"스페인 역사", q:"게르니카 폭격은 히틀러가 신무기 성능 테스트를 위해 실행한 것으로도 알려져 있다.", ans:true, ex:"2차 대전 사전 준비로 최첨단 폭격기 테스트. 스페인 내전이 2차 대전의 전주곡인 이유."},
+  {cat:"스페인 역사", q:"프랑코 독재 시기에 여성은 남편 동의 없이 은행 계좌를 개설할 수 없었다.", ans:true, ex:"극단적 가부장 사회. 운전면허도 불가. 민주화 이후 내각의 절반 이상을 여성으로 임명."},
+  {cat:"스페인 역사", q:"스페인 민주화 헌법은 1975년 프랑코 사망 직후 즉시 제정되었다.", ans:false, ex:"프랑코 사망(1975) → 후안 카를로스 1세 즉위 → 협상 과정 → 1978년 국민투표로 민주주의 헌법 확정."},
+  {cat:"스페인 역사", q:"1492년에는 스페인의 이슬람 세력 축출과 콜럼버스의 아메리카 도달이 동시에 이루어졌다.", ans:true, ex:"1월: 이슬람 축출·스페인 통일 / 10월: 콜럼버스 아메리카 도달."},
+  {cat:"스페인 역사", q:"서유럽에서 스페인은 가장 일찍 민주주의를 달성한 나라 중 하나이다.", ans:false, ex:"스페인은 서유럽에서 가장 늦게 민주주의 국가로 발전했지만, 현재 유럽에서 가장 지방자치가 잘 되는 나라."},
+
+  // 건축
+  {cat:"건축", q:"메스키타(코르도바 대사원)는 이슬람 양식만으로 지어진 순수 이슬람 건축물이다.", ans:false, ex:"이슬람 양식+기독교 기둥 양식+나중에 고딕 대성당 추가. 동서양 융합의 대표 사례."},
+  {cat:"건축", q:"알함브라 궁전은 스페인에 존재했던 마지막 이슬람 왕국의 궁전으로 1492년 함락되었다.", ans:true, ex:"그라나다 왕국. 아랍어로 '붉은 성'. 공간·빛·물의 조화가 특징."},
+  {cat:"건축", q:"무데하르 양식은 고딕 양식이 이슬람 문화의 영향을 받아 발전한 스페인 특유의 건축 양식이다.", ans:false, ex:"'로마네스크 및 고딕 양식'이 이슬람 문화의 영향을 받아 발전한 것. 기독교 기반 + 이슬람 장식 융합."},
+  {cat:"건축", q:"플라테레스크(플라테레스코) 양식은 건물 구조보다 표면의 복잡하고 화려한 장식이 특징인 스페인 고유 양식이다.", ans:true, ex:"plata=은. '은세공과 같은' 화려한 표면 장식. 살라망카 대학 정면 건물이 대표작."},
+  {cat:"건축", q:"고딕 양식은 하나님께 더 가까이 가고자 하는 신앙심을 표현하기 위해 수평적·곡선적 설계를 특징으로 한다.", ans:false, ex:"고딕 = 수직적·직선적. 뾰족한 첨탑 + 스테인드글라스. 수평·곡선이 아님."},
+  {cat:"건축", q:"세비야 대성당은 세계에서 가장 큰 성당이다.", ans:false, ex:"세계 3번째 규모 (1위: 로마 성베드로, 2위: 런던 세인트 폴). 고딕 양식의 절정."},
+  {cat:"건축", q:"르네상스 건축의 핵심 정신은 신 중심에서 인간 중심으로의 전환인 인본주의이다.", ans:true, ex:"복고주의(그리스·로마 미학 재생) + 인본주의 + 수학적 법칙 + 이성·합리."},
+  {cat:"건축", q:"바로크 양식은 르네상스의 절제·균형과 대비되어 경탄과 현혹을 지향하며 곡선을 중시한다.", ans:true, ex:"르네상스=조화·균형·이성 / 바로크=경탄·현혹·감성·곡선. 마드리드 왕궁이 대표."},
+  {cat:"건축", q:"가우디는 스페인 모더니즘 건축의 대표 건축가로, 전통 양식을 거부하고 완전히 새로운 방식만을 추구했다.", ans:false, ex:"가우디는 오히려 '과거 전통 양식을 적극 활용'. 근대성과 역사성을 절충한 것이 모더니즘."},
+  {cat:"건축", q:"사그라다 파밀리아는 '직선은 신이 만든 선이고 곡선은 인간이 만든 선이다'라는 가우디의 철학을 반영한다.", ans:false, ex:"반대. '직선은 인간이 만든 선이고 곡선은 신이 만든 선이다.' - 가우디."},
+  {cat:"건축", q:"구겐하임 미술관(빌바오)은 해체주의 건축의 백미로, 건축가 프랭크 게리의 작품이다.", ans:true, ex:"티타늄 3만여장+유리. 빌바오 효과의 주인공."},
+  {cat:"건축", q:"알함브라 궁전의 모카라베 양식은 석고로 만든 기하학적 천정 장식으로 자연적인 종유동굴처럼 보이는 것이 특징이다.", ans:true, ex:"중앙이 오목하게 들어간 형태. 벌집 느낌."},
+
+  // 음식·와인
+  {cat:"음식·와인", q:"스페인 빠에야(Paella)의 전통 재료는 해산물이다.", ans:false, ex:"발렌시아 전통 빠에야의 주재료는 돼지고기·토끼고기·닭고기. 해산물 빠에야는 변형된 형태."},
+  {cat:"음식·와인", q:"가스빠초는 이슬람 문화의 영향을 받은 스페인 남부 안달루시아 냉수프 요리이다.", ans:true, ex:"아라비아어로 '젖은 빵'. 익히지 않고 냉장 보관. 이슬람 지배 때 전래."},
+  {cat:"음식·와인", q:"하몽 이베리코는 흰 돼지 뒷다리를 9-15개월 숙성시킨 대중적 하몽이다.", ans:false, ex:"그건 하몽 세라노. 하몽 이베리코는 흑돼지, 최소 2년 이상 숙성, 고급품."},
+  {cat:"음식·와인", q:"스페인은 포도밭 면적 기준 세계 1위이지만 와인 생산량은 세계 3위이다.", ans:true, ex:"건조하고 더운 날씨+빈약한 토질+인공 물 공급 금지로 면적 대비 생산량이 적음."},
+  {cat:"음식·와인", q:"스페인 와인 등급 중 그란 레세르바는 오크통에서 최소 2년, 병에서 최소 3년 숙성한 레드와인이다.", ans:true, ex:"유일하게 오래 보관 가능한 등급. 레세르바(오크1년+병2년), 크리안사(오크1년+병6개월)."},
+  {cat:"음식·와인", q:"샤프란은 아랍의 영향을 받은 향신료로, 빠에야의 노란색이 여기서 나온다.", ans:true, ex:"하얀 꽃잎 떼고 노란 중심부 사용. 매우 고급 향신료."},
+  {cat:"음식·와인", q:"하몽과 와인을 먹는 행위는 이슬람 지배에 맞서 카톨릭 정체성을 드러내는 문화적 의미가 있다.", ans:true, ex:"이슬람은 돼지고기+음주 금지 → 스페인인이 이를 즐기는 것 = '나는 카톨릭'의 증명."},
+  {cat:"음식·와인", q:"스페인 와인의 최고급 생산지는 현재 리오하(Rioja)이다.", ans:true, ex:"19C 말 필록세라로 남부가 쑥대밭이 됐을 때 리오하만 살아남음 → 프랑스 전문가 이주 → 중심지."},
+  {cat:"음식·와인", q:"스페인의 시에스타(낮잠 문화)는 귀족이 밤새 연회 후 점심을 푸짐하게 먹고 낮잠을 자던 역사적 관습에서 유래했다.", ans:true, ex:"신대륙 황금으로 풍족했던 귀족 문화가 현재 전 스페인에 이어짐."},
+  {cat:"음식·와인", q:"따빠스(Tapas)는 '따빠(덮개)'에서 유래했으며, 더운 안달루시아에서 음식을 덮어 보호한 것에서 비롯되었다.", ans:true, ex:"작은 접시에 소량 나오는 전채요리. 스페인 바(Bar)의 필수 메뉴."},
+
+  // 축제
+  {cat:"축제", q:"파야스 축제는 마드리드에서 매년 3월에 열리는 스페인 대표 불꽃 축제이다.", ans:false, ex:"파야스 축제는 발렌시아에서 3월 15-19일 개최. 마드리드가 아님."},
+  {cat:"축제", q:"파야스 축제의 하이라이트인 라 크레마(La Crema)는 축제 기간 전시한 모든 인형을 마지막 날 밤 불태우는 행사이다.", ans:true, ex:"1년 내내 만든 종이 인형을 3월 19일 밤에 태움."},
+  {cat:"축제", q:"산 페르민 축제는 스페인 나바라 주 팜플로나에서 7월에 열리며, 헤밍웨이 소설로 세계적 축제가 되었다.", ans:true, ex:"헤밍웨이 「태양은 다시 떠오른다」. 인구 20만 도시에 200만 관광객."},
+  {cat:"축제", q:"산 페르민 소몰이에서 참가자들은 소의 뒤를 따라가며 달린다.", ans:false, ex:"소 '앞에서' 뛰어야 함. 20세기 이후 관행. 850m를 3-4분에 주파."},
+  {cat:"축제", q:"라 토마티나는 1945년 부뇰에서 한 쌍의 연인이 기념하기 위해 시작한 축제이다.", ans:false, ex:"부뇰 젊은이들의 패싸움 중 토마토를 던진 것에서 우연히 시작. 다음 해 정식 행사화."},
+  {cat:"축제", q:"스페인에서 축제가 열리지 않는 딱 하루는 12월 25일이다.", ans:true, ex:"크리스마스 = 스페인 최고 명절. 우리나라의 설+추석 같은 느낌."},
+  {cat:"축제", q:"파야스 축제는 발렌시아 지방자치단체가 주관하는 관 주도 행사이다.", ans:false, ex:"철저히 민간 주도. 파예로(Fallero)들의 자발적 활동. 까살(El Casal)이 거점."},
+
+  // 플라멩코·투우
+  {cat:"플라멩코·투우", q:"플라멩코는 인도 음악, 이슬람 음악, 카톨릭 문화가 결합된 3문화 혼합물이다.", ans:true, ex:"15C 안달루시아로 건너온 집시들의 전통음악이 기원."},
+  {cat:"플라멩코·투우", q:"플라멩코의 '할레오(Jaleo)'는 내면의 깊은 감정을 표현하는 노래를 뜻한다.", ans:false, ex:"할레오 = 청중·연주가·무희가 서로 흥을 돋굼(올레!). 판소리 추임새와 유사. 내면의 깊은 노래는 '칸떼 혼도'."},
+  {cat:"플라멩코·투우", q:"두엔데(Duende)는 집시의 한(恨)을 표현하는 플라멩코의 하위 장르이다.", ans:false, ex:"두엔데 = 기(氣)·신들림·안달루시아 대지의 혼. 집시의 한을 표현하는 단어는 '시기리야'."},
+  {cat:"플라멩코·투우", q:"오리지날 플라멩코 무용에서 캐스터네츠는 핵심 악기로 반드시 사용된다.", ans:false, ex:"오리지날 플라멩코는 캐스터네츠 없이 사파테아도(구두소리)+팔마(손뼉)+피트(손가락)로만 구성."},
+  {cat:"플라멩코·투우", q:"플라멩코는 유네스코 인류무형문화유산으로 등록되어 있다.", ans:true, ex:"억압과 천대의 대상이었던 집시 문화가 스페인을 대표하는 문화가 된 것."},
+  {cat:"플라멩코·투우", q:"투우에서 피카도르는 말을 타고 창으로 수소의 등을 찌르는 첫 번째 등장 투우사이다.", ans:true, ex:"피카(찌르다)에서 유래. 수소 힘을 뺀 뒤 퇴장."},
+  {cat:"플라멩코·투우", q:"마따도르는 붉은 천으로 수소를 유도하다 수소의 급소인 등에 칼을 찌르는 마지막 주인공 투우사이다.", ans:true, ex:"마따르(죽이다)에서 유래. 멋진 경기 후 수소 귀를 잘라 가짐."},
+  {cat:"플라멩코·투우", q:"한 투우 경기에서 세 그룹의 투우사가 총 6마리의 소를 죽인다.", ans:true, ex:"1그룹-2그룹-3그룹 순서로 각 1마리씩 담당, 다시 반복."},
+
+  // 중남미
+  {cat:"중남미", q:"'라틴아메리카'는 유럽 중심적 명칭이 아닌, 원주민의 시각을 반영한 중립적 명칭이다.", ans:false, ex:"라틴아메리카 = 유럽의 라틴족이 세운 아메리카. 철저히 유럽(+미국) 중심적 명칭. 인도아메리카가 원주민 중심."},
+  {cat:"중남미", q:"메스티소는 백인과 원주민의 혼혈을, 물라토는 백인과 흑인의 혼혈을 뜻한다.", ans:true, ex:"삼보 = 원주민+흑인 혼혈."},
+  {cat:"중남미", q:"브라질이 포르투갈어를 사용하는 이유는 또르데시야스 조약(1494)으로 브라질이 포르투갈 영역에 포함되었기 때문이다.", ans:true, ex:"카보 베르데 섬 기준 서쪽은 스페인, 동쪽은 포르투갈. 브라질이 경계선 동쪽."},
+  {cat:"중남미", q:"중남미 독립운동은 원주민과 메스티소 등 민중 세력이 주도한 아래로부터의 혁명이었다.", ans:false, ex:"중남미 태생 스페인계 백인 끄리오요(Criollo) 주도. 결국 엘리트 간 권력 이동에 불과."},
+  {cat:"중남미", q:"시몬 볼리바르는 중남미 6개국을 스페인으로부터 독립시킨 '해방자'로 불린다.", ans:true, ex:"베네수엘라 출신. 그란 콜롬비아·페루·볼리비아 초대 대통령. 볼리비아 국명의 어원."},
+  {cat:"중남미", q:"혼종성(Hybridity)은 중남미 문화의 특징으로, 장점만 있다.", ans:false, ex:"장점: 새로운 혼합 문화(탱고·살사) 탄생. 단점: 정체성 부재, 모래알처럼 분열."},
+  {cat:"중남미", q:"베네수엘라는 남미 최대 산유국임에도 불구하고 1인당 GDP가 매우 낮다.", ans:true, ex:"차베스 포퓰리즘(기본소득으로 석유 수입 낭비) + 미국·유럽 경제제재 → 인플레이션 10만%."},
+  {cat:"중남미", q:"에콰도르는 자국 화폐를 폐지하고 미국 달러를 공식 통화로 사용한다.", ans:true, ex:"극심한 인플레이션으로 발권력 포기. 남미 국가들에서 주권 포기로 논란."},
+  {cat:"중남미", q:"칠레는 한국과 중남미 국가 중 최초로 FTA를 체결한 나라이다.", ans:true, ex:"가장 성공적인 FTA로 평가. 전자기기 시장 한국 기업이 꽉 잡음."},
+  {cat:"중남미", q:"우루과이는 남미에서 가장 자유롭고 안정된 정치·사회 체제를 갖춘 나라이다.", ans:true, ex:"인구 350만, 소탈한 대통령(무히카), 비옥한 땅, 남미 최고 안정국."},
+  {cat:"중남미", q:"볼리비아는 내륙국이므로 해군이 없다.", ans:false, ex:"원래 태평양 연안국이었는데 칠레와의 전쟁으로 바다를 뺏겼지만 해군은 유지. 언젠가 되찾겠다는 의지."},
+  {cat:"중남미", q:"페루는 중남미 국가 중 한국과 가장 친한국적 관계를 유지하는 나라로 알려져 있다.", ans:true, ex:"우파·좌파 막론하고 친한국 정책. 후지모리(일본계) 정권 이후 일본과 관계 틀어진 사이 한국과 가까워짐."},
+  {cat:"중남미", q:"콜롬비아는 6.25 한국전쟁 당시 남한을 지원한 나라이다.", ans:true, ex:"중남미 국가 중 한국전 참전. 친한국적 국가."},
+
+  // 고대 문명
+  {cat:"고대 문명", q:"마야 문명은 0의 개념을 세계 최초로 발견하였다.", ans:true, ex:"20진법 사용. 점(1)과 선(5)으로 무한대 표기 가능."},
+  {cat:"고대 문명", q:"태양의 돌(아즈텍 달력)은 마야 문명의 유물이다.", ans:false, ex:"태양의 돌은 아즈텍 문명. 지름 3.6m, 두께 0.98m, 24톤."},
+  {cat:"고대 문명", q:"마야 문명은 스페인 정복으로 완전히 소멸되었다.", ans:false, ex:"스페인 군이 도착했을 때 이미 잔해만 남아있었음. 부족 간 전쟁으로 자체 붕괴."},
+  {cat:"고대 문명", q:"아즈텍 제국은 세습제가 아닌 왕족회의를 통해 국왕을 선출하였다.", ans:true, ex:"마야, 잉카와 구별되는 아즈텍의 특징. 부족연합국가."},
+  {cat:"고대 문명", q:"잉카 문명은 순수혈통 유지를 위해 형제자매 간 결혼을 허용하였다.", ans:true, ex:"장남에게 왕위 세습. 중앙집권 체제."},
+  {cat:"고대 문명", q:"말린체는 최초의 유럽인과 아메리카 원주민 간의 결혼 당사자로, 메스티소의 원조가 되는 자녀를 낳았다.", ans:true, ex:"아즈텍 황족 / 코르테스와 결혼 / 최초로 유럽어 배운 원주민 / 통역사 역할."},
+  {cat:"고대 문명", q:"쿠굴칸 피라미드는 4면에 각 91개의 계단이 있고 꼭대기 1개를 합하면 총 365개가 된다.", ans:true, ex:"농업의 신 쿠쿨칸을 모시기 위해 건설. 세계 3위 규모. 3중 피라미드."},
+  {cat:"고대 문명", q:"잉카 제국은 중앙집권 체제 유지를 위해 쿠스코를 중심으로 3,250마일의 도로망을 건설하였다.", ans:true, ex:"마추픽추 포함 잉카 건축술. 홍수에도 잉카 건물은 손상 없이 버팀."},
+  {cat:"고대 문명", q:"인티라이미(태양제)는 아즈텍의 전통 축제로 매년 6월 24일 개최된다.", ans:false, ex:"인티라이미는 잉카의 전통 축제. 황제 = 태양의 아들."},
+
+  // 멕시코
+  {cat:"멕시코", q:"멕시코 혁명(1910-1920)은 20세기 최초의 사회주의 혁명이다.", ans:false, ex:"20세기 최초의 '사회혁명'. 최초의 사회주의 혁명은 러시아 볼셰비키 혁명(1917)."},
+  {cat:"멕시코", q:"에밀리아노 사빠따는 멕시코 혁명 당시 북부 농민을 대변한 지도자였다.", ans:false, ex:"사빠따는 남부 농민 지도자. 북부 지도자는 빤초 비야."},
+  {cat:"멕시코", q:"멕시코 벽화 운동의 3대 거장은 디에고 리베라, 시케이로스, 오로스코이다.", ans:true, ex:"리베라(아버지)/시케이로스(마르크스주의)/오로스코(비판적 추상). 각자 다른 시각."},
+  {cat:"멕시코", q:"사파티스타 민족해방군(EZLN)은 1994년 NAFTA 발효일에 봉기한 공산주의 세력이다.", ans:false, ex:"공산주의 세력 아님. 세계화에 맞서는 상징적 저항 세력. 사빠따 이름 차용."},
+  {cat:"멕시코", q:"디에고 리베라는 사회주의를 추종하여 자신의 벽화에 레닌을 포함시켰다.", ans:true, ex:"'십자가의 남자' 작품에 볼셰비키 혁명 이끈 레닌 포함. 전형적인 강남좌파로 평가됨."},
+
+  // 탱고
+  {cat:"탱고", q:"탱고의 직접적 전신인 밀롱가는 쿠바의 빈민가에서 성행한 음악과 춤이다.", ans:false, ex:"밀롱가는 아르헨티나 부에노스아이레스 빈민 지역에서 성행. 쿠바의 아바네라가 아르헨티나로 와서 칸돔베와 합쳐진 것."},
+  {cat:"탱고", q:"반도네온은 독일에서 발명되었지만 탱고의 핵심 악기가 되었다.", ans:true, ex:"19C 말 독일 이민자와 함께 아르헨티나 유입. 키보드 없는 아코디언 유사 악기."},
+  {cat:"탱고", q:"탱고는 원래부터 아르헨티나 상류층의 고상한 춤으로 시작하였다.", ans:false, ex:"유흥가 여성+꼼빠드리토(기둥서방)의 춤에서 시작. 파리에서 순화된 뒤 역수입되어 귀족적 요소 추가됨."},
+  {cat:"탱고", q:"밀롱가는 탱고의 전신인 춤 형식이면서 동시에 탱고를 추는 '장소'를 의미하기도 한다.", ans:true, ex:"2박자 탱고 음악을 밀롱가, 탱고 추는 공간도 밀롱가. 4박자=탱고, 3박자=발스."},
+  {cat:"탱고", q:"카를로스 가르델은 아르헨티나에서 태어난 탱고 황제이다.", ans:false, ex:"프랑스에서 태어나 어려서 아르헨티나로 이민. 탱고를 세계 음악으로 만든 황금기의 주역."},
+  {cat:"탱고", q:"아르헨티나 더비인 리버플레이트 vs 보카주니어스의 라이벌 구도는 역사적·정치적 이유에서 비롯되었다.", ans:false, ex:"아르헨티나 더비는 '계급적' 이유(영국계 상류층 vs 하층민). 역사·정치적 이유는 스페인 엘 클라시코."},
+  {cat:"탱고", q:"쿠바에서 살사·차차차·룸바 같은 독특한 음악이 발전한 이유 중 하나는 스페인이 노예를 개인 단위가 아닌 묶음 단위로 거래하여 아프리카 고유 문화가 유지될 수 있었기 때문이다.", ans:true, ex:"미국식 노예제(개인 단위)와 달리 스페인식(묶음 단위)으로 인해 고향 문화 유지 가능."},
+
+  // 종합
+  {cat:"종합", q:"스페인 내전 당시 영국과 프랑스는 공화파(인민전선) 정부군을 적극 지원하였다.", ans:false, ex:"영국·프랑스는 불간섭(히틀러 성장이 두려워서). 오히려 프랑코 반란군에 호감 표시."},
+  {cat:"종합", q:"'Spains'라고 복수형을 쓰는 이유는 역사적으로 스페인에 다양한 문화가 공존해왔기 때문이다.", ans:true, ex:"스페인 기초 1번 내용. 다양한 왕국·문화·언어의 연합체."},
+  {cat:"종합", q:"돈키호테는 12-13세기를 배경으로 16세기 말 인물의 시대착오적 사고를 보여주는 작품이다.", ans:true, ex:"세르반테스 작. 근대로 이행 중이던 16세기 인물이 중세 기사가 되려는 것 = 시대착오."},
+  {cat:"종합", q:"스페인의 레알 마드리드와 FC바르셀로나의 라이벌 구도는 순수하게 축구 실력 경쟁에서 비롯된 것이다.", ans:false, ex:"스페인 내전 때 프랑코가 레알 마드리드 지원+카탈루냐 탄압이 역사적 배경. 카스티야 중앙집권 vs 카탈루냐 민족주의."},
+  {cat:"종합", q:"모비다(Movida) 문화는 프랑코 독재에 대한 반동으로 1980년대 초 스페인 청년들 사이에 번성한 체제 저항 문화이다.", ans:true, ex:"페드로 알모도바르 감독이 대표 인물. 스페인이 유럽에서 가장 자유로운 사회가 되는 계기."},
+  {cat:"종합", q:"빌바오 효과가 발생한 주요 원인 중 하나는 스페인 포항제철이 빌바오 철강 산업을 무너뜨렸기 때문이다.", ans:false, ex:"한국 포항제철(포스코)이 빌바오 철강 산업 붕괴의 원인. 스페인이 아닌 한국 기업."},
+  {cat:"종합", q:"파티오(Patio) 양식은 이슬람 건축에서 유래한 중앙정원 양식으로, 스페인을 통해 신대륙 교회 건축에도 영향을 주었다.", ans:true, ex:"야외 의식에 익숙한 인디오들의 개종을 위해 카톨릭이 이슬람 건축 양식 차용."},
+];
+
+let scoreCorrect = 0, scoreTotal = 0;
+
+function buildOX() {
+  const container = document.getElementById('ox-container');
+  if (!container) return;
+
+  // 카테고리별로 그룹화
+  const cats = {};
+  oxData.forEach((item, i) => {
+    if (!cats[item.cat]) cats[item.cat] = [];
+    cats[item.cat].push({...item, idx: i});
+  });
+
+  let html = '';
+  Object.entries(cats).forEach(([cat, items]) => {
+    html += `<div style="margin-bottom:24px;">
+      <div style="font-weight:700;font-size:0.88rem;color:var(--blue-dark);padding:8px 14px;background:var(--surface2);border-radius:8px;margin-bottom:10px;border-left:4px solid var(--blue-main);">
+        📂 ${cat} (${items.length}문제)
+      </div>`;
+    items.forEach(item => {
+      html += `<div class="ox-item" id="ox-${item.idx}" style="background:white;border:1.5px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:8px;">
+        <div style="font-size:0.88rem;font-weight:500;margin-bottom:10px;color:var(--text);">Q${item.idx+1}. ${item.q}</div>
+        <div style="display:flex;gap:8px;">
+          <button onclick="answerOX(${item.idx}, true)" style="flex:1;padding:8px;border:1.5px solid var(--border);border-radius:6px;cursor:pointer;background:white;font-size:0.9rem;font-weight:700;color:#1b5e20;font-family:-apple-system,BlinkMacSystemFont,sans-serif;transition:all 0.15s;" id="btn-o-${item.idx}">⭕ O</button>
+          <button onclick="answerOX(${item.idx}, false)" style="flex:1;padding:8px;border:1.5px solid var(--border);border-radius:6px;cursor:pointer;background:white;font-size:0.9rem;font-weight:700;color:#880e4f;font-family:-apple-system,BlinkMacSystemFont,sans-serif;transition:all 0.15s;" id="btn-x-${item.idx}">❌ X</button>
+        </div>
+        <div id="result-${item.idx}" style="display:none;margin-top:10px;padding:10px 14px;border-radius:6px;font-size:0.85rem;line-height:1.6;"></div>
+      </div>`;
     });
-  }
-  const resultEl = ul.parentElement.querySelector('.quiz-result');
-  if (resultEl) {
-    resultEl.style.display = 'block';
-    resultEl.style.color = isCorrect ? '#1b5e20' : '#880e4f';
-    resultEl.textContent = isCorrect ? '✅ 정답! 완벽해.' : '❌ 오답. 다시 교안을 확인해봐!';
-  }
+    html += '</div>';
+  });
+  container.innerHTML = html;
 }
 
-// 정답 버튼 표시를 위해 data-answer 마킹
-document.querySelectorAll('.quiz-options').forEach(ul => {
-  ul.querySelectorAll('button').forEach(btn => {
-    const origClick = btn.getAttribute('onclick');
-    if (origClick && origClick.includes('true')) {
-      btn.dataset.isAnswer = 'true';
-    }
-  });
-});
+function answerOX(idx, userAnswer) {
+  const item = oxData[idx];
+  const isCorrect = (userAnswer === item.ans);
+  const resultEl = document.getElementById(`result-${idx}`);
+  const btnO = document.getElementById(`btn-o-${idx}`);
+  const btnX = document.getElementById(`btn-x-${idx}`);
+  const boxEl = document.getElementById(`ox-${idx}`);
+
+  // 이미 답한 경우 무시
+  if (btnO.disabled) return;
+
+  btnO.disabled = true;
+  btnX.disabled = true;
+  scoreTotal++;
+
+  if (isCorrect) {
+    scoreCorrect++;
+    boxEl.style.borderColor = '#81c784';
+    boxEl.style.background = '#f1f8e9';
+    resultEl.style.background = '#e8f5e9';
+    resultEl.style.borderLeft = '3px solid #81c784';
+    resultEl.innerHTML = `✅ <strong>정답!</strong> 정답: ${item.ans ? 'O' : 'X'}<br>💡 ${item.ex}`;
+  } else {
+    boxEl.style.borderColor = '#f48fb1';
+    boxEl.style.background = '#fff5f5';
+    resultEl.style.background = '#fce4ec';
+    resultEl.style.borderLeft = '3px solid #f48fb1';
+    resultEl.innerHTML = `❌ <strong>오답.</strong> 정답: ${item.ans ? 'O' : 'X'}<br>💡 ${item.ex}`;
+  }
+  resultEl.style.display = 'block';
+
+  // 정답 버튼 강조
+  if (item.ans) {
+    btnO.style.background = '#e8f5e9';
+    btnO.style.borderColor = '#81c784';
+  } else {
+    btnX.style.background = '#fce4ec';
+    btnX.style.borderColor = '#f48fb1';
+  }
+
+  document.getElementById('score-display').textContent = `${scoreCorrect} / ${scoreTotal}`;
+}
+
+function resetAll() {
+  scoreCorrect = 0; scoreTotal = 0;
+  document.getElementById('score-display').textContent = '0 / 0';
+  buildOX();
+}
+
+// 페이지 로드 시 OX 퀴즈 빌드
+document.addEventListener('DOMContentLoaded', buildOX);
 </script>
 </body>
 </html>
